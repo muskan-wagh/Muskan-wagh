@@ -32,17 +32,13 @@ Indore, India | B.Tech CSE | Class of 2027
 
 ## About Me
 
-I'm a Computer Science student and full-stack developer who enjoys turning ideas into functional, well-engineered products.
+### About Me
 
-I like working across the entire development process — understanding a problem, designing the experience, building the backend, integrating services, and getting the product deployed.
+Curiosity brought me to code. The question that keeps me here is: **How can an idea become something people actually use?**
 
-My recent work has taken me beyond traditional web development into **RAG systems, AI-powered applications, cloud infrastructure, and developer tooling.**
+I enjoy exploring how things work, experimenting with new technologies, and building products that solve real problems — from full-stack applications to AI-powered systems.
 
-I'm particularly interested in understanding how real-world software systems are designed, scaled, and improved.
-
-Outside development, I enjoy contributing to student communities, collaborating with other developers, and exploring ideas that can become useful products.
-
-> Build with patience. Refine with intent. Ship with clarity.
+Always learning. Always building. Always asking what's possible next.
 
 <p align="center">
   <a href="https://muskanwagh.vercel.app/">
@@ -246,7 +242,6 @@ Participated in student outreach and career development initiatives.
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Muskan-wagh&show_icons=true&hide_border=true&theme=transparent&title_color=3ECF8E&icon_color=3ECF8E&include_all_commits=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muskan-wagh&layout=compact&hide_border=true&theme=transparent&title_color=3ECF8E" />
 </p>
 
