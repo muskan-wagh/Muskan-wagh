@@ -1,122 +1,270 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1000&color=3ECF8E&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;MERN+Stack+Specialist;Building+Web+Products;Products+Enthusiastic" />
+ <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1000&color=3ECF8E&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;Building+Scalable+Web+Products;Exploring+AI+%26+Cloud+Engineering;Turning+Ideas+Into+Products" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Muskan-wagh&color=3ECF8E&style=flat" />
-  <img src="https://img.shields.io/github/followers/Muskan-wagh?style=flat&logo=github" />
-  <img src="https://img.shields.io/github/stars/Muskan-wagh?style=flat&logo=github" />
+  <a href="https://github.com/Muskan-wagh">
+    <img src="https://komarev.com/ghpvc/?username=Muskan-wagh&color=3ECF8E&style=flat-square&label=PROFILE+VIEWS" />
+  </a>
+  <img src="https://img.shields.io/github/followers/Muskan-wagh?style=flat-square&color=3ECF8E&label=Followers" />
+  <img src="https://img.shields.io/github/stars/Muskan-wagh?style=flat-square&color=3ECF8E&label=Stars" />
 </p>
 
 ---
 
-```
+```bash
 muskan@sage:~$ whoami
-Full Stack Developer | MERN Specialist | Google Student Ambassador
 
-muskan@sage:~$ echo $FOCUS
-Building scalable web apps • Exploring performance optimization • Creating smooth user experiences
+Full Stack Developer | Computer Science Student
+
+muskan@sage:~$ echo $CURRENT_FOCUS
+
+Full-Stack Engineering
+AI-Powered Applications
+Cloud Infrastructure & System Design
 
 muskan@sage:~$ cat location.txt
-Indore, India | 3rd Year CS Student | Available for Internships & Opportunities
+
+Indore, India | B.Tech CSE | Class of 2027
 ```
 
 ---
 
-## About
+## About Me
 
-I'm a full-stack developer passionate about building modern web applications with clean, maintainable code. I specialize in the **MERN stack** (MongoDB, Express, React, Node.js) and love turning ideas into polished, functional products.
+I'm a Computer Science student and full-stack developer who enjoys turning ideas into functional, well-engineered products.
 
-Currently exploring **Next.js Server Components**, **API design**, and **scalable architecture**. Community-driven developer involved with **Google Developers Group** and always excited about learning new technologies.
+I like working across the entire development process — understanding a problem, designing the experience, building the backend, integrating services, and getting the product deployed.
 
-> "Build with patience. Refine with intent. Ship with clarity."
+My recent work has taken me beyond traditional web development into **RAG systems, AI-powered applications, cloud infrastructure, and developer tooling.**
 
-📍 **Based in:** Indore, India  
-🎓 **Education:** SAGE University Indore (B.Tech Computer Science, 2027)  
-📧 [muskanwagh1608@gmail.com](mailto:muskanwagh1608@gmail.com) | 💼 [LinkedIn](https://linkedin.com/in/muskanwagh) | 🐙 [GitHub](https://github.com/Muskan-wagh)
+I'm particularly interested in understanding how real-world software systems are designed, scaled, and improved.
+
+Outside development, I enjoy contributing to student communities, collaborating with other developers, and exploring ideas that can become useful products.
+
+> Build with patience. Refine with intent. Ship with clarity.
+
+<p align="center">
+  <a href="https://muskanwagh.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-3ECF8E?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/muskan-wagh/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:muskanwagh1608@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## Tech Stack
+## Tech Stack & Tools
 
-**Languages**
+<p align="center">
+  <strong>Languages</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=js,ts,c,cpp,html,css&theme=dark" />
+</p>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34C26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+<p align="center">
+  <strong>Frontend Development</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,framer,expo&theme=dark" />
+</p>
 
-**Frontend**
+<p align="center">
+  <strong>Backend & Databases</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase,mongodb,mysql,redis&theme=dark" />
+</p>
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+<p align="center">
+  <strong>AI & Engineering</strong>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/RAG-7B61FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenRouter-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-6366F1?style=for-the-badge" />
+</p>
 
-**Backend**
+<p align="center">
+  <strong>Cloud & DevOps</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux,git,github&theme=dark" />
+</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=flat-square&logo=mongodb&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+<p align="center">
+  <strong>Developer Tools & Platforms</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=vscode,postman,vercel,npm,pnpm&theme=dark" />
+</p>
 
 ---
 
 ## Featured Projects
 
-**Campus Connect** — Student Club Discovery Platform  
-Next.js, Tailwind CSS, Framer Motion · [View →](https://github.com/Muskan-wagh)  
-Centralized platform for discovering clubs, organizations, and campus events with smooth animations and responsive design.
+### 01. CampusFlow
+**Campus Placement Platform**
 
-**Full-Stack Next.js Application** — Performance Optimization  
-Next.js, React Server Components · [View →](https://github.com/Muskan-wagh)  
-Explored best practices in web performance, rendering strategies, and scalable full-stack architecture.
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+</p>
 
-**Node.js REST API** — Backend Architecture  
-Node.js, Express.js · [View →](https://github.com/Muskan-wagh)  
-Designed and built scalable REST API with clean architecture, proper route organization, and server-side best practices.
+A cloud-backed campus placement platform designed to bring students, recruiters, and placement administrators into one connected ecosystem.
 
-**React Component Library** — Design Systems  
-React, Vite, Custom Hooks · [View →](https://github.com/Muskan-wagh)  
-Advanced React patterns including compound components, custom hooks, and context architecture for reusable design systems.
+- Developed a shared backend architecture for web and mobile clients.
+- Worked with serverless AWS infrastructure.
+- Implemented API-driven application workflows.
+- Built a mobile experience using Expo.
+
+[Repository →](https://github.com/Muskan-wagh/campusFlow-)
 
 ---
 
-## Experience & Roles
+### 02. HireStack
+**AI-Powered Recruitment & Resume Intelligence**
 
-**Google Student Ambassador** (2025 – 2026)  
-*Google for Gemini*  
-Representing Google AI initiatives on campus, organizing workshops, and serving as liaison between Google and university.
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-7B61FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+</p>
 
-**Sponsorship Co-Lead** (2024 – 2025)  
-*Google Developers Group on Campus, SAGE University Indore*  
-Managed sponsorship pipeline, built industry partnerships, founding team member of GDG chapter.
+An AI-powered recruitment platform that helps evaluate candidates through contextual resume analysis and job-description matching.
 
-**Campus Ambassador** (2025)  
-*MyCaptain*  
-Led on-campus marketing campaigns and coordinated student outreach for career development.
+- Resume parsing and candidate profiling.
+- Semantic search using vector embeddings.
+- Multi-signal candidate ranking.
+- Caching and efficient retrieval workflows.
+- Designed to support human decision-making rather than replace interviewers.
 
-**Campus Representative** (2025)  
-*Pregrad*  
-Facilitated career development initiatives and student outreach programs.
+[Repository →](https://github.com/Muskan-wagh/rag-system) · [Live Demo →](https://hirestack-vert.vercel.app/)
+
+---
+
+### 03. Echo
+**CI/CD Failure Analyzer**
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI--Powered-7B61FF?style=flat-square" />
+</p>
+
+A developer-focused reliability tool designed to help teams understand CI/CD pipeline failures and identify recurring issues.
+
+- CI/CD failure analysis.
+- Failure fingerprinting and recurring issue identification.
+- Flaky test investigation.
+- AI-assisted failure explanations.
+- Focus on improving developer visibility into pipeline reliability.
+
+[Repository →](https://github.com/Muskan-wagh/CI-CD-reliability-monitor) · [Live Demo →](https://echo-cicd.vercel.app/)
+
+---
+
+04. PayProof — AI-Powered Milestone Payments
+<p>
+  <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logoColor=black" />
+  <img src="https://img.shields.io/badge/Turso-4FF8D2?style=flat-square&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenRouter-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/PayPal-003087?style=flat-square&logo=paypal&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+</p>
+
+An AI-powered milestone payment platform built for the PayPal AI Hackathon 2026, designed to make freelance payments more transparent and accountable.
+
+Clients fund project milestones through PayPal, AI generates acceptance checklists from project briefs, and freelancers submit evidence of completed work. AI evaluates the submitted proof, while the client retains final approval over payments.
+
+Key engineering highlights:
+- AI-generated acceptance checklists using structured outputs.
+- Vision-based evaluation of submitted images and PDF documents.
+- PayPal Orders API for payment creation and capture.
+- PayPal Payouts API for freelancer payouts.
+- Server-side payment verification and amount integrity checks.
+- Role-based authorization for clients and freelancers.
+- Append-only audit ledger tracking milestone state transitions.
+- Human approval gates ensuring AI cannot independently move money.
+- Retry and fallback handling for AI failures.
+Architecture: Next.js server-side application + OpenRouter AI + PayPal Sandbox + SQLite/Drizzle ORM.
+
+<p align="center">
+  <a href="https://github.com/muskan-wagh/paypal-ai-hackathon">
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://paypal-ai-hackathon-rouge.vercel.app">
+    <img src="https://img.shields.io/badge/Live-View_Project-3ECF8E?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## Experience & Community
+
+**Google Student Ambassador** | 2025–2026
+
+Representing Google's student initiatives, promoting AI tools, and organizing campus engagement activities.
+
+**Sponsorship Lead — GDG on Campus, SAGE University**
+
+Worked on sponsorship outreach, industry partnerships, and organizing developer community events.
+
+**Campus President — Badverse** | 2025–Present
+
+Contributing to student community building, leadership initiatives, and campus engagement.
+
+**Campus Ambassador — MyCaptain & Pregrad**
+
+Participated in student outreach and career development initiatives.
 
 ---
 
 ## Certifications & Achievements
 
-- **Full-Stack Development Training** — Coding Blocks (2024)
-- **Smart India Hackathon 2025** — SAGE University Indore (Technical creativity & teamwork)
-- **GDG on Campus Founding Team Member** — Recognized for community contribution (2024–2025)
+- Full Stack Web Development — Coding Blocks
+- DevOps & CI/CD for Beginners
+- Agile Scrum Master Certification
+- Smart India Hackathon — Internal Hackathon Qualification
+- GDG on Campus — Founding Team Contribution
 
 ---
 
+## GitHub Statistics
+
 <p align="center">
-  <strong>Open to collaborations, internships, and learning opportunities.</strong><br/>
-  <a href="mailto:muskanwagh1608@gmail.com">Drop me a line</a> — I reply within 24 hours.
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Muskan-wagh&show_icons=true&hide_border=true&theme=transparent&title_color=3ECF8E&icon_color=3ECF8E&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muskan-wagh&layout=compact&hide_border=true&theme=transparent&title_color=3ECF8E" />
+</p>
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=Muskan-wagh&theme=transparent&hide_border=true&ring=3ECF8E&fire=3ECF8E&currStreakLabel=3ECF8E" />
+</p>
+
+---
+
+## Let's Connect
+
+<p align="center">
+  <strong>Curious by nature. Consistent by choice.</strong>
+  <br/>
+  Always building, learning, and improving.
+  <br/><br/>
+  <a href="https://muskanwagh.vercel.app/">Portfolio</a> ·
+  <a href="https://github.com/Muskan-wagh">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/muskan-wagh/">LinkedIn</a> ·
+  <a href="mailto:muskanwagh1608@gmail.com">Email</a>
 </p>
